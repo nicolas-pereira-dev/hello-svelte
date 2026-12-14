@@ -1,0 +1,11 @@
+.main-section {
+  text-align: center;
+  
+  span {
+    color: orange ;
+  }
+
+  div {
+    margin-top: 20px;
+  }
+}
