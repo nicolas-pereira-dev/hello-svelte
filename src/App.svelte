@@ -1,6 +1,7 @@
 <script>
   import './app.css';
   import Table from './lib/Table.svelte';
+  import IncreaseButton from './lib/IncreaseButton.svelte';
   let src = 'https://upload.wikimedia.org/wikipedia/commons/1/1b/Svelte_Logo.svg?utm_source=fr.wikipedia.org&utm_campaign=index&utm_content=original';
   let name = 'world';
   
@@ -24,10 +25,7 @@
   <div>
     <input bind:value={input} />
     <button onclick={click}>Reverse me</button>
-    <div>
-      <button onclick={()=>a++}>Add 1 to {a}</button>
-      <button onclick={()=>b++}>Add 1 to {b}</button>
-    </div>
+    <IncreaseButton bind:a={a} bind:b={b}/>
   </div>
   <Table {input} {a} {b}/>
 </section>
