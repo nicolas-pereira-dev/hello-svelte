@@ -2,7 +2,7 @@
     import UserCard from "./UserCard.svelte";
 
     let globalIndex = 0;
-    let display = $state(true); //$props();
+    let {display = $bindable()} = $props();
     let userList = $state([]);
     let user = $state({
         id: -1,
