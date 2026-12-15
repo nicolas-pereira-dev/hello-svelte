@@ -1,7 +1,7 @@
 .main-section {
   text-align: center;
   
-  span {
+  > span {
     color: orange ;
   }
 

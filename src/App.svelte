@@ -2,6 +2,7 @@
   import './app.css';
   import Table from './lib/Table.svelte';
   import IncreaseButton from './lib/IncreaseButton.svelte';
+  import Greetings from './lib/Greetings.svelte';
   let src = 'https://upload.wikimedia.org/wikipedia/commons/1/1b/Svelte_Logo.svg?utm_source=fr.wikipedia.org&utm_campaign=index&utm_content=original';
   let name = 'world';
   
@@ -21,11 +22,13 @@
 
 <section class="main-section">
   <h1>Hello <span>{name}</span>!</h1>
-  <img {src} width="100" alt="logo">
+  <img {src} width="50" alt="logo">
   <div>
     <input bind:value={input} />
     <button onclick={click}>Reverse me</button>
     <IncreaseButton bind:a={a} bind:b={b}/>
   </div>
   <Table {input} {a} {b}/>
+  <hr>
+  <Greetings display={true} />
 </section>
